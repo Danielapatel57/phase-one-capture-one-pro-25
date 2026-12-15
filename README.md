@@ -75,3 +75,4 @@ Styles and presets designed for version 24 load in version 25 with the same adju
 Phase One and Capture One are trademarks of Phase One A/S. Camera and file format names such as CR3, ARW, and DNG belong to their respective owners. Version numbers and release dates listed here reflect the public release history of the Windows build.
 
 <!-- m:f7f660e4c6 -->
+
